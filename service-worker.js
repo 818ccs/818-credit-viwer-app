@@ -1,4 +1,4 @@
-const CACHE = '818-credit-shell-v1';
+const CACHE = '818-credit-shell-v1-1-mobile';
 const SHELL = [
   './',
   './index.html',
